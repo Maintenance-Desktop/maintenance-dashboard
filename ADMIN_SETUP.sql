@@ -1,0 +1,9 @@
+-- Jalankan hanya jika Anda ingin memastikan akun karyawan pertama menjadi admin.
+-- Ganti email dengan email perusahaan Anda setelah akun tersebut diundang dan berhasil login.
+-- UPDATE public.profiles SET role='admin' WHERE id=(SELECT id FROM auth.users WHERE email='admin@perusahaan.co.id');
+--
+-- Penting:
+-- 1. Supabase > Authentication > Settings: nonaktifkan Allow new users to sign up (invite-only).
+-- 2. Undang karyawan dari Authentication > Users > Add user / Invite user.
+-- 3. Ubah role akun admin pertama dengan query UPDATE di atas.
+-- 4. Jangan pernah menaruh service_role key di config.js / browser.
